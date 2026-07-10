@@ -6,7 +6,7 @@
 
 I turn workforce data into operational decisions.
 
-Currently **[Title] at In House**, where I've helped scale operations from our first customer to **100+** through hypergrowth — building the scheduling, forecasting, and real-time operations infrastructure to support it.
+Currently **Operations lead at In House Health**, where I've helped scale operations from our first customer to **100+** through hypergrowth — building the scheduling, forecasting, and real-time operations infrastructure to support it.
 
 With six years across workforce management and implementation, my special sauce is **highlighting the human element in data transformation and visualization** to derive actionable insights that improve both employee experience and operational efficiency.
 
