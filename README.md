@@ -10,17 +10,12 @@ Currently Product Operations Manager at In House Health, where I've helped scale
 
 With six years across workforce management and implementation, my special sauce is highlighting the human element in data transformation and visualization to derive actionable insights that improve both employee experience and operational efficiency.
 
-My recent work spans three areas: **systems** I build, **processes** I design, and **AI** I use every day. What started as experimenting with Claude is now how much of my team's operating work runs.
+My recent work is increasingly **systems and AI**. What started as experimenting with Claude is now how much of my team's operating work runs.
 
 ## This workspace contains
 
 ### 🛠️ Systems
 * [Support Inbox Triage with Claude](Case%20Study%20-%20Support%20Inbox%20Triage%20with%20Claude.md): an automated first pass on a growing support inbox, with approval for anything risky. Cut daily email processing from 1.5+ hours to about 30 minutes.
-* [Release Readiness Tracker](Case%20Study%20-%20Release%20Readiness%20Tracker.md): scans upcoming releases and tracks what ops must verify, train, and communicate before each one ships.
-
-### 🔁 Process
-* [Self-Service Program and Pop-Up A/B Test](Case%20Study%20-%20Self-Service%20Program%20and%20Popup%20AB%20Test.md): an in-app video library and pop-ups to reduce repeat training calls, with a test to learn what content format works.
-* [Choosing a Customer Support Tool](Case%20Study%20-%20Choosing%20a%20Customer%20Support%20Tool.md): from a long wish list to three must-haves, trials of two tools, and a recommendation.
 
 ### 🤖 AI
 * [Automated Video Generation](Case%20Study%20-%20Automated%20Video%20Generation.md): a script that records product walkthroughs on its own. 54 videos recorded, about 16 hours of hands-on time saved.
